@@ -1,5 +1,3 @@
-## Instalasi
-
 Frastyle CSS Framework memiliki beberapa cara mudah untuk instalasi ke dalam proyek anda. Cara yang paling sering digunakan adalah menginstal menggunakan CDN atau _Content Delivery Network_. Mengapa CDN? karena, mampu meningkatkan kecepatan website saat diakses. Cukup dengan menambahkan beberapa baris kode ke proyek untuk menginstal CDN, Frastyle siap untuk anda gunakan.
 
 Ingin menggunakan metode instalasi lain? Tenang, kami menyediakan metode lain untuk instalasi, yaitu menggunakan _package manager_ atau secara manual dengan mengunduh file template awal proyek.
@@ -8,7 +6,7 @@ Ingin menggunakan metode instalasi lain? Tenang, kami menyediakan metode lain un
 
 Berikut terdapat 3 mode instlasi yang tersedia saat ini. Pilih salah satu metode yang menurut anda nyaman digunakan.
 
-### # Instalasi dengan CDN (Content Delivery Network)
+## # Instalasi dengan CDN (Content Delivery Network)
 
 Cukup dengan memasukkan perintah berikut ke file `.html` di dalam elemen tag `<head>`, Anda sudah melakukan instalasi Frastyle framework.
 
@@ -17,7 +15,7 @@ Cukup dengan memasukkan perintah berikut ke file `.html` di dalam elemen tag `<h
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/frastyle-css/dist/css/frastyle.min.css">
 ```
 
-### # Instalasi dengan Manejer Paket (Package Manager)
+## # Instalasi dengan Manejer Paket (Package Manager)
 
 Sering menggunakan package manager? Cukup dengan menjalankan salah satu kode berikut anda sudah bisa menggunakan Frastyle framework.
 
@@ -39,7 +37,7 @@ Setelah selesai melakukan instalasi Yarn/NPM, masukkan kode berikut ke dalam fil
 @import "./node_modules/frastyle-css/dist/css/frastyle.min.css";
 ```
 
-### # Instalasi Manual
+## # Instalasi Manual
 
 Template awal website besserta file framework yang sudah terkompresi. Cukup dengan mengunduh dan ekstrak file, proyek website sudah siap digunakan.
 
