@@ -2,7 +2,7 @@ Frastyle CSS Framework memiliki beberapa cara mudah untuk instalasi ke dalam pro
 
 Ingin menggunakan metode instalasi lain? Tenang, kami menyediakan metode lain untuk instalasi, yaitu menggunakan _package manager_ atau secara manual dengan mengunduh file template awal proyek.
 
-> _Kami menyarankan menggunakan framework versi terakhir yang telah setabil untuk digunakan. Namun apabila ingin menggunakan versi sebelumnya, anda dapat temukan di [Catatan Versi Rilis](https://github.com/frastyle/frastyle-css/releases)._
+> _Kami menyarankan menggunakan framework versi terakhir yang telah setabil untuk digunakan. Namun apabila ingin menggunakan versi sebelumnya, anda dapat temukan di [Catatan Versi Rilis](https://github.com/frastyle/frastyle-css/blob/main/CHANGELOG.md)._
 
 Berikut terdapat 3 mode instlasi yang tersedia saat ini. Pilih salah satu metode yang menurut anda nyaman digunakan.
 
@@ -41,4 +41,4 @@ Setelah selesai melakukan instalasi Yarn/NPM, masukkan kode berikut ke dalam fil
 
 Template awal website besserta file framework yang sudah terkompresi. Cukup dengan mengunduh dan ekstrak file, proyek website sudah siap digunakan.
 
-<a href='https://github.com/frastyle/frastyle-css/releases/download/v0.1.0/frastyle-css-v0.1.0.zip' target='_blank'>Unduh Framework</a>
+<a href='https://github.com/frastyle/frastyle-css/releases/latest/download/frastyle-css-0.2.0.zip' target='_blank'>Unduh Framework</a>
